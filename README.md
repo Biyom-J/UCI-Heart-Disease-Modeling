@@ -1,17 +1,19 @@
-# Heart Disease Prediction: Week 1
+# UCI Heart Disease Modeling
 
-## Dataset
-UCI Heart Disease, Cleveland data (`ucimlrepo`, id=45): 303 patients, 13 input features. `ca` and `thal` have a few missing values.
-The target `num` (0 to 4) is made binary: 0 = no disease, 1 to 4 = disease.
+Clinical tabular ML workflow on the UCI Cleveland Heart Disease dataset (`ucimlrepo`, `id=45`), organized into weekly submissions with leakage-free preprocessing.
 
-## EDA takeaways
-1. Classes are fairly balanced: 54% no disease, 46% disease.
-2. Patients with asymptomatic chest pain had the highest disease rate (about 73%).
-3. `thal`, `ca`, `exang` and `oldpeak` rise with disease; maximum heart rate falls.
+## Repository Structure
 
-## Preprocessing
-Stratified 80/20 split (`random_state=42`), then median imputation and `StandardScaler`, both fitted on training data only.
+| Folder | Status | Summary |
+| :--- | :--- | :--- |
+| `Week 1/` | Submitted | EDA, missing-value handling, and leakage-free 80/20 split (`README.md`, `01_eda_preprocessing.ipynb`) |
+| `Week 2/` | Planned | Upcoming milestone (`README.md`) |
+| `Week 3/` | Planned | Upcoming milestone (`README.md`) |
+| `Week 4/` | Planned | Upcoming milestone (`README.md`) |
 
-## How to run
-    pip install ucimlrepo pandas matplotlib seaborn scikit-learn jupyter
-Open `notebooks/01_eda_preprocessing.ipynb` and run all cells.
+## Environment Setup
+From the repository root (`F:\UCI-Heart-Disease-Modeling`), activate your virtual environment and install dependencies from `requirements.txt`:
+
+```cmd
+.venv\Scripts\activate.bat
+pip install -r requirements.txt
